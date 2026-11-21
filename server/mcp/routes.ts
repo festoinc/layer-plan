@@ -360,7 +360,7 @@ export function registerMcpRoutes(
         "how_to_work_with_this_mcp",
         {
           description:
-            "Return this server's full working guide: the project model, the two planning modes, tool result envelopes, ETag and revision rules, and the document read/write contract. Call it first, before other tools, and follow it.",
+            "Return this server's full working guide: the project model, the three planning modes, tool result envelopes, ETag and revision rules, and the document read/write contract. Call it first, before other tools, and follow it.",
           inputSchema: {},
           annotations: { readOnlyHint: true, destructiveHint: false },
         },

@@ -76,6 +76,11 @@ describe("remote MCP", () => {
     );
     expect(init.body.result.instructions).toContain("Whole project first");
     expect(init.body.result.instructions).toContain("Criterion by criterion");
+    expect(init.body.result.instructions).toContain("Dump and sort");
+    expect(init.body.result.instructions).toContain("Mode 3 — dump and sort");
+    expect(init.body.result.instructions).toContain(
+      "Keep a running list in chat",
+    );
     expect(init.body.result.instructions).toContain(
       "Chapter: I want authorization to work",
     );

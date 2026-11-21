@@ -59,6 +59,20 @@ It would be cool if all planning happened automatically       (root chapter)
     └── Invalid rows are reported instead of dropped
 ```
 
+### Three ways to plan with an agent
+
+An agent connected over MCP asks how you want to work, and you can switch
+later:
+
+- **Whole project first** — you describe the project, the agent discusses scope
+  and answers, proposes the decomposition tree, and writes all criteria.
+- **Criterion by criterion** — you agree the goal and chapters, then walk the
+  criteria one at a time, each discussed before it is written.
+- **Dump and sort** — you throw in ideas, decisions and criteria as they occur,
+  in any order. The agent asks a clarifying question where it matters, decides
+  which branch each item belongs to, files it, and keeps a running list of what
+  is captured and what is still open.
+
 The same contract is given to AI agents connected over MCP: the server sends it
 as initialization instructions and exposes it through the
 `how_to_work_with_this_mcp` tool. See

@@ -653,6 +653,8 @@ configuration, HTTPS requirements and limits. Ask before destructive changes.
 
 The MCP instructions model a project as a chapter tree with success criteria:
 adding a criterion to a non-final chapter creates its subchapter on the backend.
-Before writing, the agent offers two planning modes — a whole-project
-discussion that it turns into all detailed criteria, or an interactive
-criterion-by-criterion walk — and does not pick one on the user's behalf.
+Before writing, the agent offers three planning modes — a whole-project
+discussion that it turns into all detailed criteria, an interactive
+criterion-by-criterion walk, or dump and sort, where the user drops ideas and
+criteria as they occur and the agent asks the clarifying question, chooses the
+branch and files each item — and does not pick one on the user's behalf.
